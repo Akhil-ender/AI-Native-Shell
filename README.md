@@ -16,7 +16,7 @@ A smart shell that translates natural language commands into Linux commands usin
 
 ### Prerequisites
 
-1. **Python 3.7+**
+1. **Python 3.10+**
 2. **Ollama** (recommended for AI features)
    ```bash
    # Install Ollama
@@ -265,4 +265,3 @@ rm ai_shell_history.db
 ---
 
 **Note**: This is an MVP (Minimum Viable Product) focused on core functionality. The AI model may not handle all edge cases perfectly, and the safety features, while comprehensive, should not be considered foolproof. Always review generated commands before execution in production environments.
-# AI-Native-Shell
